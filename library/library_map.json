@@ -59,6 +59,14 @@
       "description": "ボイジャーとの通信を入口に、深宇宙通信網DSNの誕生、通信技術の進化、運営と未来を追う特集です。",
       "x": 820,
       "y": 750
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "short_name": "Research",
+      "description": "RapasAI Labの調査・分析成果をnoteで公開告知した記事の履歴です。",
+      "x": 125,
+      "y": 750
     }
   ],
   "roads": [
