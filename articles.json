@@ -435,8 +435,7 @@
     "cover": "https://assets.st-note.com/production/uploads/images/328667894/rectangle_large_type_2_3e548db0ac07fc4c2a7dafd620023558.png?width=800",
     "url": "https://note.com/rapasai_lab/n/n895c7ff226d6",
     "recommendation": "攻撃されたのはFX会社ではなく、取引ツールが動くクラウドでした。なぜFX口座の不正操作につながったのか。攻撃の経緯と、GMOが選んだ復旧方法を追います。",
-    "published_at": "2026-10-26",
-    "note_metadata_source": "note_rss_ogp"
+    "published_at": "2026-10-26"
   },
   {
     "id": 41,
@@ -445,8 +444,7 @@
     "cover": "https://assets.st-note.com/production/uploads/images/328811301/rectangle_large_type_2_317d101574213da5bb8a057dd455be7a.png?width=800",
     "url": "https://note.com/rapasai_lab/n/nda105608b101",
     "recommendation": "サイバー攻撃の侵入口は、高性能AIで見つけられるのか。脆弱性発見の実績と調査方法を検証し、企業がAIを使ってシステムを守るための条件を考えます。",
-    "published_at": "2026-10-26",
-    "note_metadata_source": "note_rss_ogp"
+    "published_at": "2026-10-26"
   },
   {
     "id": 42,
@@ -456,8 +454,7 @@
     "url": "https://note.com/rapasai_lab/n/n1e75deac4482",
     "recommendation": "企業の機密情報を外部へ送らずに、高性能AIでセキュリティ対策ができるとしたら？ AIを専用エンジンとして提供する仕組みと、開発企業・クラウド事業者の新しい収益モデルを考えます。",
     "published_at": "2026-10-27",
-    "note_money_pickup": true,
-    "note_metadata_source": "note_rss_ogp"
+    "note_money_pickup": true
   },
   {
     "id": 43,
@@ -466,8 +463,7 @@
     "cover": "https://assets.st-note.com/production/uploads/images/329484307/rectangle_large_type_2_1d7912a5552ee6485cc0303ba38cbb56.png?width=800",
     "url": "https://note.com/rapasai_lab/n/n7de0b0dd9849?app_launch=false",
     "recommendation": "",
-    "published_at": "2026-10-28",
-    "note_metadata_source": "note_rss_ogp"
+    "published_at": "2026-10-28"
   },
   {
     "id": 44,
@@ -488,7 +484,7 @@
     "recommendation": "宇宙探査は、通信が途絶えたら終わる。\n約50年前のボイジャーと、今も通信を続ける地球。その命綱となる深宇宙通信網DSNは、どう進化してきたのか。誕生から現在、そして宇宙通信の未来を追う特集。",
     "published_at": "2026-11-01",
     "special_order": 0,
-    "note_metadata_source": "note_rss_ogp",
+    "note_metadata_source": "note_pdf_link",
     "recommendation_slot": "voyager_special_pick"
   },
   {
@@ -500,7 +496,7 @@
     "recommendation": "",
     "published_at": "2026-11-01",
     "special_order": 1,
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_link"
   },
   {
     "id": 47,
@@ -511,7 +507,7 @@
     "recommendation": "",
     "published_at": "2026-11-01",
     "special_order": 2,
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_link"
   },
   {
     "id": 48,
@@ -522,41 +518,41 @@
     "recommendation": "",
     "published_at": "2026-11-02",
     "special_order": 3,
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_link"
   },
   {
     "id": 49,
     "title": "第4回：深宇宙通信網DSNは、何を生み出してきたのか",
     "category": "special",
-    "cover": "https://assets.st-note.com/production/uploads/images/331715910/rectangle_large_type_2_2d28beb389e3ed6d2c6cfc8e88012e4b.png?width=800",
+    "cover": "https://assets.st-note.com/production/uploads/images/331715910/rectangle_large_type_2_2d28beb389e3ed6d2c6cfc8e88012e4b.png?width=1200",
     "url": "https://note.com/rapasai_lab/n/n5b0557a3e9cf?app_launch=false",
     "recommendation": "",
     "published_at": "2026-11-03",
     "special_order": 4,
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_link"
   },
   {
     "id": 50,
     "title": "第5回：深宇宙通信網DSNは、なぜ限界に近づいたのか――20年間の運営から考える再建策",
     "category": "special",
-    "cover": "https://assets.st-note.com/production/uploads/images/332573244/rectangle_large_type_2_d4c569a64b37c2970a4650103678eb8b.png?width=800",
+    "cover": "https://assets.st-note.com/production/uploads/images/332573244/rectangle_large_type_2_d4c569a64b37c2970a4650103678eb8b.png?width=1200",
     "url": "https://note.com/rapasai_lab/n/naa1a5fbe367b?app_launch=false",
     "recommendation": "",
     "published_at": "2026-11-05",
     "special_order": 5,
-    "note_metadata_source": "note_rss_ogp",
+    "note_metadata_source": "note_pdf_link",
     "note_money_pickup": true
   },
   {
     "id": 51,
     "title": "データセンターの騒音と排熱は、どこまで防げるのか――法規制の限界を補う自治体の環境協定",
     "category": "infra",
-    "cover": "https://assets.st-note.com/production/uploads/images/333133777/rectangle_large_type_2_c006b95c3fed6d5a5b5b1abc0e60e796.png?width=800",
+    "cover": "https://assets.st-note.com/production/uploads/images/333133777/rectangle_large_type_2_c006b95c3fed6d5a5b5b1abc0e60e796.png?width=1200",
     "url": "https://note.com/rapasai_lab/n/n1759b72d768d",
     "recommendation": "データセンターの騒音や排熱は、設計によってどこまで防げるのか。北九州と昭島の事例から、法規制で守れる範囲とその限界を調べました。地域の生活環境を守るために、自治体と事業者は何を約束すべきなのか。環境協定のあり方を考えます。",
     "published_at": "2026-11-07",
     "recommendation_slot": "environment_agreement_pick",
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_link"
   },
   {
     "id": 52,
@@ -651,42 +647,43 @@
     "id": 60,
     "title": "【Research】GX戦略地域における自治体の役割――誘致ではないデータセンター整備へ",
     "category": "research",
-    "cover": "https://assets.st-note.com/production/uploads/images/342327323/rectangle_large_type_2_9649459e46175c77f0a42d67488a6e92.png?width=800",
+    "cover": "",
     "url": "https://note.com/rapasai_lab/n/ncc56ae46f7be",
     "recommendation": "",
     "published_at": "2026-11-29",
     "note_money_pickup": true,
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "pending_note_rss_ogp"
   },
   {
     "id": 61,
     "title": "【お知らせ】自治体のデータセンター整備を構想段階から支援します｜GX戦略地域「データセンター集積型」",
     "category": "research",
-    "cover": "https://assets.st-note.com/production/uploads/images/342329216/rectangle_large_type_2_b52953d47037537f40ddaea799e644d1.png?width=800",
+    "cover": "",
     "url": "https://note.com/rapasai_lab/n/n0c34f7f621a2?app_launch=false",
     "recommendation": "",
     "published_at": "2026-11-29",
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "pending_note_rss_ogp"
   },
   {
     "id": 62,
     "title": "【Research】データセンターはどう設計されるのか――用途・設備構成・立地・事業者の相互関係",
     "category": "research",
-    "cover": "https://assets.st-note.com/production/uploads/images/343366413/rectangle_large_type_2_7c188a20a095b5e562bb6725bcbd034d.png?width=800",
+    "cover": "https://assets.st-note.com/production/uploads/images/343366413/rectangle_large_type_2_7c188a20a095b5e562bb6725bcbd034d.png?width=1200",
     "url": "https://note.com/rapasai_lab/n/nb726b74ba20c",
     "recommendation": "",
     "published_at": "2026-12-01",
-    "note_metadata_source": "note_rss_ogp",
+    "note_metadata_source": "pending_note_rss_ogp",
     "note_money_pickup": true
   },
   {
     "id": 63,
     "title": "【Research】GX戦略地域における企業誘致――データセンターをどう設計するか",
     "category": "research",
-    "cover": "https://assets.st-note.com/production/uploads/images/343801466/rectangle_large_type_2_ab98d15c895101bd3a45b0713ee6651a.png?width=800",
+    "cover": "https://assets.st-note.com/production/uploads/images/343801466/rectangle_large_type_2_ab98d15c895101bd3a45b0713ee6651a.png?width=1200",
     "url": "https://note.com/rapasai_lab/n/nc4a04ca4d056",
     "recommendation": "",
     "published_at": "2026-12-02",
-    "note_metadata_source": "note_rss_ogp"
+    "note_metadata_source": "note_pdf_official_cover_url",
+    "note_money_pickup": true
   }
 ]
