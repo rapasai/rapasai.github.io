@@ -102,7 +102,7 @@ main.research-level-area .area-title:lang(ja) {font-family:"Hiragino Mincho ProN
 .report-page .crumb {padding-top:30px;margin-bottom:14px;line-height:1.8}
 .report-title {font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP",serif;font-size:clamp(26px,3vw,36px);font-weight:400;line-height:1.5;color:#273038;margin:0 0 24px}
 .report-cover {margin:0 0 24px;border-radius:6px;overflow:hidden}
-.report-cover img {display:block;width:100%;height:auto}
+.report-cover img {display:block;width:100%;max-width:740px;height:auto;margin-left:auto;margin-right:auto}
 .report-contents {background:white;border:1px solid #DCE4EA;border-radius:6px;padding:36px clamp(24px,5vw,66px)}
 .report-contents h2 {font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;color:#365F7A;margin:0 0 22px;font-size:25px}
 .report-toc-group {border-top:1px solid #DCE4EA;padding:18px 0}
