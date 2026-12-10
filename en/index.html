@@ -1,22 +1,14 @@
 <!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="RapasAI Lab researches questions and topics of interest from multiple perspectives and publishes independent research and analysis.">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="RapasAI Lab researches questions and topics of interest from multiple perspectives and publishes independent research and analysis." name="description"/>
 <title>RapasAI Lab | Research Library</title>
-<meta name="author" content="RapasAI Lab">
-<meta name="publisher" content="RapasAI Lab">
-<link rel="canonical" href="https://rapasai.jp/en/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="RapasAI Lab">
-<meta property="og:title" content="RapasAI Lab | Research Library">
-<meta property="og:url" content="https://rapasai.jp/en/">
-  <meta property="og:image" content="https://rapasai.jp/en/assets/rapasai-logo-mark.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="240">
-  <meta property="og:image:height" content="240">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"RapasAI Lab — English","url":"https://rapasai.jp/en/","publisher":{"@type":"Organization","name":"RapasAI Lab","url":"https://rapasai.jp/"}}</script>
+<meta content="RapasAI Lab" name="author"/>
+<meta content="RapasAI Lab" name="publisher"/>
 <style>
 :root{
   --bg:#F3F6F8;--surface:#FFFFFF;--ink:#273038;--muted:#5C6871;--line:#DCE4EA;
@@ -67,90 +59,120 @@ main{max-width:1150px;margin:auto;padding:0 28px 68px}.intro{margin:0 -28px 42px
 .navlinks .japanese-switch:hover{background:#244B39;border-color:#244B39;color:#fff;text-decoration:none}
 .navlinks .japanese-switch:focus-visible{outline:3px solid #7BA78B;outline-offset:3px}
 .japanese-switch-icon{height:17px;width:17px;flex:none}
+
+.latest-list{margin-top:14px}.latest-list a{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--blue);font-weight:650}.latest-list a:hover{text-decoration:underline}.latest-status{font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap}.gx-group{border-top:1px solid var(--line);padding-top:12px}.gx-group>h3{font-size:19px;color:var(--blue);margin:0 0 15px}.placeholder{aspect-ratio:16/9;display:grid;align-content:center;text-align:center;background:#E7EFF5;color:#526979;font-size:13px}.planned:hover{box-shadow:none}.planned:hover .card-title{text-decoration:none}.preview-note{font-size:13px;color:var(--muted);padding:8px 0;text-align:center}.planned{scroll-margin-top:20px}
+/* Research scope shelves */
+.shelfbox{--shelf-accent:#365f7a;--shelf-tint:#edf4f8;--shelf-edge:#b9cfde;border-color:var(--shelf-edge);border-left:4px solid var(--shelf-accent)}
+#dsn-shelf{--shelf-accent:#344568;--shelf-tint:#e8edf5;--shelf-edge:#bec9da}
+#data-center-shelf{--shelf-accent:#52616b;--shelf-tint:#edf0f2;--shelf-edge:#c5cfd5}
+#japan-shelf,#gx-shelf{--shelf-accent:#365f7a;--shelf-tint:#e7f0f7;--shelf-edge:#b4cddd}
+#international-shelf{--shelf-accent:#38674e;--shelf-tint:#e8f2eb;--shelf-edge:#b5d1be}
+.shelfbox > .shelfhead{background:var(--shelf-tint);color:var(--shelf-accent)}
+.shelfbox > .shelfhead:hover{filter:brightness(.97)}
+.shelfbox > .shelfcontent{background:var(--shelf-tint);border-top-color:var(--shelf-edge)}
+.shelf-description{display:block;font-size:13px;line-height:1.6;font-weight:400;color:#4b5b65;margin-top:5px}
+.shelfbox > summary .chevron{transform:rotate(45deg);margin-top:-5px;border-color:var(--shelf-accent)}
+.shelfbox[open] > summary .chevron{transform:rotate(225deg);margin-top:5px}
+#data-center-shelf > .shelfcontent > .shelfbox:first-child{margin-top:0}
+#gx-shelf{margin-top:0;border-left-width:2px}
+#gx-shelf > .shelfhead{font-size:16px}
+.international-empty{margin:0;color:#486353;font-size:14px}
+@media(max-width:700px){.shelfbox > .shelfcontent{padding:12px 9px}.shelf-controls{gap:8px}.shelfhead{gap:8px}.shelf-description{font-size:12px}.count{white-space:nowrap}}
+
+.latest-copy .card-title{margin:0;font-size:18px;line-height:1.4}
+@media(max-width:700px){.latest-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.latest-copy{padding:10px}.latest-copy .card-title{font-size:15px}}
+
+.latest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,260px));gap:16px;justify-content:start}.latest-card{display:block;min-width:0;color:inherit;text-decoration:none;border:1px solid #DDE5EA;background:#fff;border-radius:5px;overflow:hidden}.latest-card:hover{border-color:#89AFC5}.latest-card .card-cover{width:100%;aspect-ratio:16/9;object-fit:contain;background:#E7EFF5}.latest-copy{padding:14px}.latest-card:only-child{max-width:300px}.latest-grid:has(> :only-child){grid-template-columns:minmax(0,300px)}#latest .feature-shell{width:fit-content;max-width:100%}@media(max-width:700px){.latest-grid:has(> :only-child){grid-template-columns:minmax(0,260px)}}
 </style>
-</head>
+<style>
+/* Compact publication cards; independent from the library card layout. */
+.latest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.latest-card{min-width:0;display:flex;flex-direction:column;border:1px solid #DDE5EA;background:#fff;border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .15s ease,box-shadow .15s ease}
+.latest-card:hover{border-color:#89AFC5;box-shadow:0 5px 18px rgba(27,70,94,.12)}
+.latest-card:focus-visible{outline:3px solid #365F7A;outline-offset:3px}
+.latest-card .card-cover,.latest-card .placeholder{width:100%;aspect-ratio:16/9;object-fit:contain;background:#E7EFF5}
+.latest-copy{padding:15px 16px 18px;min-width:0}
+.latest-copy .card-caption{font-size:10px;margin:0 0 7px}
+.latest-copy .card-title{font-size:19px;line-height:1.4;margin:0 0 9px}
+.latest-copy .card-desc{font-size:13px;line-height:1.65}
+#dsn-shelf > summary,#data-center-shelf > summary{padding-top:14px;padding-bottom:14px}
+@media(max-width:700px){.latest-grid{grid-template-columns:minmax(0,1fr)}.latest-card .card-cover{max-height:250px;object-fit:contain}.latest-copy .card-title{font-size:20px}}
+</style><link href="https://rapasai.jp/en/" rel="canonical"/><meta content="website" property="og:type"/><meta content="RapasAI Lab" property="og:site_name"/><meta content="RapasAI Lab | Research Library" property="og:title"/><meta content="https://rapasai.jp/en/" property="og:url"/><meta content="https://rapasai.jp/en/assets/rapasai-logo-mark.png" property="og:image"/><meta content="image/png" property="og:image:type"/><meta content="240" property="og:image:width"/><meta content="240" property="og:image:height"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"RapasAI Lab — English","url":"https://rapasai.jp/en/","publisher":{"@type":"Organization","name":"RapasAI Lab","url":"https://rapasai.jp/"}}</script></head>
 <body>
 <header class="site-header">
-  <nav>
-    <a class="brand" href="index.html" aria-label="RapasAI Lab home">
-      <img src="https://rapasai.jp/en/assets/rapasai-logo-mark.png" alt="" width="68" height="68">
-      <span>RapasAI Lab</span>
-    </a>
-    <div class="navlinks" aria-label="Site navigation">
-      <a href="#featured">Featured Research</a>
-      <a href="#about">About</a>
-      <a href="contact/index.html">Contact</a>
-      <a class="japanese-switch" href="../" lang="ja" hreflang="ja" aria-label="Switch to Japanese"><svg class="japanese-switch-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-4.5 6-4.5 9s1.5 6 4.5 9M12 3c3 3 4.5 6 4.5 9S15 18 12 21"/></svg><span>日本語</span></a>
-    </div>
-  </nav>
+<nav>
+<a aria-label="RapasAI Lab home" class="brand" href="index.html">
+<img alt="" height="68" src="assets/rapasai-logo-mark.png" width="68"/>
+<span>RapasAI Lab</span>
+</a>
+<div aria-label="Site navigation" class="navlinks">
+<a href="#latest">Newly Added Articles</a><a href="#featured">Research Library</a>
+<a href="#about">About</a>
+<a href="contact/index.html">Contact</a>
+<a aria-label="Switch to Japanese" class="japanese-switch" href="../" hreflang="ja" lang="ja"><svg aria-hidden="true" class="japanese-switch-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c-3 3-4.5 6-4.5 9s1.5 6 4.5 9M12 3c3 3 4.5 6 4.5 9S15 18 12 21"></path></svg><span>日本語</span></a>
+</div>
+</nav>
 </header>
-
 <main>
-  <section class="intro">
-    <div class="intro-inner">
-      <p class="eyebrow">INDEPENDENT RESEARCH &amp; ANALYSIS</p>
-      <p>RapasAI Lab investigates questions and topics of interest from multiple perspectives using publicly available information.</p>
-      <p>This English site will present selected research for readers outside Japan.</p>
-    </div>
-  </section>
-
-  <section class="featured" id="featured" aria-labelledby="featured-title">
-    <div class="sectionheading">
-      <h1 id="featured-title">Featured Research</h1>
-      <div class="subtitle">English edition</div>
-    </div>
-    <div class="feature-shell">
-      <p class="feature-label">SPECIAL FEATURE</p>
-      <p class="feature-title">Voyager and the Deep Space Network</p>
-      <p class="feature-description">A research series tracing how the Deep Space Network has supported deep-space exploration—from communication with Voyager to the history, technology, infrastructure, and future of space communications.</p>
-
-      <details class="shelfbox" id="dsn-shelf" open aria-label="Voyager and the Deep Space Network article shelf">
-        <summary class="shelfhead">
-          <span class="shelf-name">Voyager and the Deep Space Network</span>
-          <span class="shelf-controls"><span class="count">2 articles</span><span class="chevron" aria-hidden="true"></span></span>
-        </summary>
-        <div class="shelfcontent">
-          <div class="article-grid"><a class="article-card" href="dsn/part-00/index.html"><img class="card-cover" src="https://rapasai.jp/en/dsn/part-00/assets/dsn-cover.png" alt="Illustration of a deep-space communications network connecting Earth and spacecraft against a star-filled sky" loading="lazy"><div class="card-copy"><p class="card-caption">SPECIAL FEATURE · INTRODUCTION</p><h3 class="card-title">Voyager, One Light-Day Away</h3><p class="card-subtitle">How the Deep Space Network Supports and Expands Space Exploration</p><p class="card-desc">Voyager is approaching a distance of one light-day from Earth. An introduction to the Deep Space Network, its history, technology, and future.</p></div></a>
-<a class="article-card" href="dsn/part-05/index.html"><img class="card-cover" src="https://rapasai.jp/en/dsn/part-05/assets/dsn-cover.png" alt="Desert radio observatory and maintenance records, cover artwork for the DSN management analysis" loading="lazy"><div class="card-copy"><p class="card-caption">SPECIAL FEATURE · PART 05</p><h3 class="card-title">Why Has the Deep Space Network Approached Its Limits?</h3><p class="card-subtitle">Rebuilding the DSN in Light of Twenty Years of Management</p><p class="card-desc">An examination of two decades of GAO and NASA OIG audits, DSN capacity shortages, management decisions, and proposals for sustaining deep-space communications.</p></div></a></div>
-        </div>
-      </details>
-    </div>
-
-    <div class="feature-shell">
-      <p class="feature-label">RESEARCH ARTICLE</p>
-      <p class="feature-title">Data Centers and Local Communities</p>
-      <p class="feature-description">Research on how data center infrastructure affects surrounding communities, and how technical design, regulation, and local agreements can reduce environmental impacts.</p>
-      <details class="shelfbox" id="data-center-shelf" open aria-label="Data centers and local communities article shelf">
-        <summary class="shelfhead">
-          <span class="shelf-name">Data Centers and Local Communities</span>
-          <span class="shelf-controls"><span class="count">1 article</span><span class="chevron" aria-hidden="true"></span></span>
-        </summary>
-        <div class="shelfcontent">
-          <div class="article-grid"><a class="article-card" href="data-center/environment-agreement/index.html"><img class="card-cover" src="https://rapasai.jp/en/data-center/environment-agreement/assets/data-center-environment.png" alt="Data center facilities monitored alongside a residential area, illustrating environmental monitoring of noise and waste heat" loading="lazy"><div class="card-copy"><p class="card-caption">RESEARCH ARTICLE</p><h3 class="card-title">Data Center Noise and Waste Heat in Japan</h3><p class="card-subtitle">How Local Environmental Agreements Address the Limits of Regulation</p><p class="card-desc">An examination of data center noise, low-frequency sound, vibration, and waste heat in Japan, the limits of Japanese regulation, and how local environmental agreements could protect surrounding communities.</p></div></a></div>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <section class="about" id="about" aria-labelledby="about-title">
-    <h2 id="about-title">About RapasAI Lab</h2>
-    <p>RapasAI Lab is an independent research and analysis project based in Japan. We examine technology, industry, infrastructure, and related social issues through public-source research.</p>
-    <p>The main Japanese site contains the full research library. Selected works will be published here in English.</p>
-  </section>
-
-  <section class="contact-strip" aria-labelledby="contact-title">
-    <h2 id="contact-title">Contact</h2>
-    <p>For inquiries about research, analysis, or article production, please use the contact form.</p>
-    <a href="contact/index.html">Go to Contact →</a>
-  </section>
+<section class="intro">
+<div class="intro-inner">
+<p class="eyebrow">INDEPENDENT RESEARCH &amp; ANALYSIS</p>
+<p>RapasAI Lab investigates questions and topics of interest from multiple perspectives using publicly available information.</p>
+<p>This English site will present selected research for readers outside Japan.</p>
+</div>
+</section>
+<section class="featured" id="latest"><div class="sectionheading"><h2>Newly Added Articles</h2><div class="subtitle">English edition</div></div><div class="feature-shell"><div class="latest-grid"><a class="latest-card" href="data-center/gx-data-center-cluster/index.html"><img alt="Illustration of data center clusters in Japan" class="card-cover" src="data-center/gx-data-center-cluster/assets/title-image.png"/><div class="latest-copy"><h3 class="card-title">What Are GX Strategic Regions (Data Center Cluster Category)?</h3></div></a></div></div></section><section aria-labelledby="featured-title" class="featured" id="featured">
+<div class="sectionheading">
+<h1 id="featured-title">Research Library</h1>
+<div class="subtitle">English edition</div>
+</div>
+<div class="feature-shell">
+<p class="feature-label">RESEARCH</p>
+<p class="feature-title">Data Center &amp; Digital Infrastructure</p>
+<p class="feature-description">Research on data center design, environmental impacts, regional development, and public policy.</p>
+<details aria-label="Data Center &amp; Digital Infrastructure article shelf" class="shelfbox" id="data-center-shelf" open="">
+<summary class="shelfhead">
+<span class="shelf-name">Data Center &amp; Digital Infrastructure</span>
+<span class="shelf-controls"><span class="count">2 articles</span><span aria-hidden="true" class="chevron"></span></span>
+</summary>
+<div class="shelfcontent">
+<details class="shelfbox japan-shelf" id="japan-shelf" open=""><summary class="shelfhead"><span class="shelf-name">Research on Japan<span class="shelf-description">Research focused on Japan, examining data center development, environmental management, regional development, and public policy.</span></span><span class="shelf-controls"><span class="count">2 articles</span><span aria-hidden="true" class="chevron"></span></span></summary><div class="shelfcontent"><div class="article-grid"><a class="article-card" href="data-center/environment-agreement/index.html"><img alt="Data center facilities monitored alongside a residential area, illustrating environmental monitoring of noise and waste heat" class="card-cover" loading="lazy" src="data-center/environment-agreement/assets/data-center-environment.png"/><div class="card-copy"><p class="card-caption">RESEARCH ARTICLE</p><h3 class="card-title">Data Center Noise and Waste Heat in Japan</h3><p class="card-subtitle">How Local Environmental Agreements Address the Limits of Regulation</p><p class="card-desc">An examination of data center noise, low-frequency sound, vibration, and waste heat in Japan, the limits of Japanese regulation, and how local environmental agreements could protect surrounding communities.</p></div></a><details class="shelfbox gx-shelf" id="gx-shelf"><summary class="shelfhead"><span class="shelf-name">Japan’s GX Strategic Regions (Data Center Cluster Category)<span class="shelf-description">Japan’s national GX policy and regional data center development.</span></span><span class="shelf-controls"><span class="count">1 article</span><span aria-hidden="true" class="chevron"></span></span></summary><div class="shelfcontent"><div class="article-grid"><a class="article-card" href="data-center/gx-data-center-cluster/index.html" id="article-gx"><img alt="Illustration of data center clusters in Japan" class="card-cover" src="data-center/gx-data-center-cluster/assets/title-image.png"/><div class="card-copy"><p class="card-caption">RESEARCH ARTICLE</p><h3 class="card-title">What Are GX Strategic Regions (Data Center Cluster Category)?</h3><p class="card-desc">The background and policy objectives behind the establishment of GX Strategic Regions (Data Center Cluster Category), the design of the framework, and the nine designated regions.</p></div></a></div></div></details></div></div></details><details class="shelfbox international-shelf" id="international-shelf"><summary class="shelfhead"><span class="shelf-name">International Research<span class="shelf-description">Data center infrastructure, international case studies, and comparative research beyond Japan.</span></span><span class="shelf-controls"><span class="count">0 articles</span><span aria-hidden="true" class="chevron"></span></span></summary><div class="shelfcontent"><p class="international-empty">No articles published yet. This shelf is reserved for future international research.</p></div></details></div>
+</details>
+</div>
+<div class="feature-shell">
+<p class="feature-label">SPECIAL FEATURE</p>
+<p class="feature-title">Voyager and the Deep Space Network</p>
+<p class="feature-description">A research series tracing how the Deep Space Network has supported deep-space exploration—from communication with Voyager to the history, technology, infrastructure, and future of space communications.</p>
+<details aria-label="Voyager and the Deep Space Network article shelf" class="shelfbox" id="dsn-shelf">
+<summary class="shelfhead">
+<span class="shelf-name">Voyager and the Deep Space Network</span>
+<span class="shelf-controls"><span class="count">2 articles</span><span aria-hidden="true" class="chevron"></span></span>
+</summary>
+<div class="shelfcontent">
+<div class="article-grid"><a class="article-card" href="dsn/part-00/index.html"><img alt="Illustration of a deep-space communications network connecting Earth and spacecraft against a star-filled sky" class="card-cover" loading="lazy" src="dsn/part-00/assets/dsn-cover.png"/><div class="card-copy"><p class="card-caption">SPECIAL FEATURE · INTRODUCTION</p><h3 class="card-title">Voyager, One Light-Day Away</h3><p class="card-subtitle">How the Deep Space Network Supports and Expands Space Exploration</p><p class="card-desc">Voyager is approaching a distance of one light-day from Earth. An introduction to the Deep Space Network, its history, technology, and future.</p></div></a>
+<a class="article-card" href="dsn/part-05/index.html"><img alt="Desert radio observatory and maintenance records, cover artwork for the DSN management analysis" class="card-cover" loading="lazy" src="dsn/part-05/assets/dsn-cover.png"/><div class="card-copy"><p class="card-caption">SPECIAL FEATURE · PART 05</p><h3 class="card-title">Why Has the Deep Space Network Approached Its Limits?</h3><p class="card-subtitle">Rebuilding the DSN in Light of Twenty Years of Management</p><p class="card-desc">An examination of two decades of GAO and NASA OIG audits, DSN capacity shortages, management decisions, and proposals for sustaining deep-space communications.</p></div></a></div>
+</div>
+</details>
+</div>
+</section>
+<section aria-labelledby="about-title" class="about" id="about">
+<h2 id="about-title">About RapasAI Lab</h2>
+<p>RapasAI Lab is an independent research and analysis project based in Japan. We examine technology, industry, infrastructure, and related social issues through public-source research.</p>
+<p>The main Japanese site contains the full research library. Selected works will be published here in English.</p>
+</section>
+<section aria-labelledby="contact-title" class="contact-strip">
+<h2 id="contact-title">Contact</h2>
+<p>For inquiries about research, analysis, or article production, please use the contact form.</p>
+<a href="contact/index.html">Go to Contact →</a>
+</section>
 </main>
-<footer class="site-footer" aria-label="Publisher and copyright information">
-  <div class="footer-inner">
-    <p class="footer-publisher"><strong>RapasAI Lab</strong></p>
-    <p class="footer-description">Independent Research &amp; Analysis</p>
-    <p class="footer-copyright">© 2026 RapasAI Lab. All rights reserved.</p>
-    <p class="footer-citation">When citing our research, please credit RapasAI Lab and link to the relevant article.</p>
-  </div>
+<footer aria-label="Publisher and copyright information" class="site-footer">
+<div class="footer-inner">
+<p class="footer-publisher"><strong>RapasAI Lab</strong></p>
+<p class="footer-description">Independent Research &amp; Analysis</p>
+<p class="footer-copyright">© 2026 RapasAI Lab. All rights reserved.</p>
+<p class="footer-citation">When citing our research, please credit RapasAI Lab and link to the relevant article.</p>
+</div>
 </footer>
-</body>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(a.getAttribute('href').slice(1));if(!target)return;for(let p=target;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;}}));</script></body>
 </html>
