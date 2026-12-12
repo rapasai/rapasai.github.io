@@ -1,0 +1,79 @@
+
+:root{
+  --bg:#F3F6F8;--surface:#FFFFFF;--ink:#273038;--muted:#5C6871;--line:#DCE4EA;
+  --blue:#365F7A;--blue-mid:#6889A0;--blue-soft:#E7EFF5;--blue-pale:#F4F8FB;
+}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.75}a{color:inherit}
+.site-header nav{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;gap:22px}.brand{display:flex;align-items:center;gap:17px;text-decoration:none;min-width:0}.brand span{font-weight:800;font-size:36px;line-height:1.12;letter-spacing:.012em;color:#202A31}.navlinks{display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-size:14px;color:#405969}.navlinks a{text-decoration:none;white-space:nowrap}.navlinks a:hover{text-decoration:underline}
+main{max-width:1150px;margin:auto;padding:0 28px 68px}.intro{margin:0 -28px 42px;padding:36px 60px 34px;background:#fff;border-bottom:1px solid #E2E7EA}.intro-inner{max-width:1150px;margin:auto}.intro p{max-width:900px;margin:0 0 9px;line-height:1.95;font-size:16px;color:#3F4A52}.eyebrow{font-size:12px!important;font-weight:800;letter-spacing:.18em;color:#55758B!important;margin-bottom:9px!important}
+.featured{background:var(--blue-soft);border:1px solid #D3E0E8;border-radius:6px;padding:29px;margin-bottom:48px}.sectionheading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px}.sectionheading h1,.sectionheading h2{margin:0;letter-spacing:.025em}.sectionheading h1{font-size:29px}.sectionheading h2{font-size:24px}.subtitle{font-size:13px;color:#63727C}.feature-shell{background:#fff;border:1px solid #DDE6EB;border-radius:5px;padding:22px 24px;box-shadow:0 2px 9px rgba(35,55,68,.04)}.feature-shell + .feature-shell{margin-top:22px}.feature-label{font-size:11px;letter-spacing:.12em;font-weight:800;color:#55758B;margin:0 0 8px}.feature-title{font-size:23px;line-height:1.5;font-weight:760;margin:0 0 11px;color:#27343C}.feature-description{font-size:15px;line-height:1.9;color:#46545D;max-width:900px;margin:0}.shelfbox{margin-top:18px;background:#fff;border:1px solid #DDE5EA;border-radius:5px;overflow:hidden}.shelfhead{padding:18px 20px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:15px;font-weight:750;font-size:18px}.count{font-size:13px;color:#6A7881;font-weight:500}.shelfcontent{border-top:1px solid #E4EAEE;background:#FAFCFD;padding:30px 22px}.empty-state{min-height:150px;display:grid;place-items:center;text-align:center;color:#687781}.empty-state p{margin:0;max-width:600px;font-size:14px;line-height:1.9}.empty-state strong{display:block;color:#41515C;font-size:15px;margin-bottom:5px}
+.about{background:#fff;border:1px solid #E0E6E9;border-radius:5px;padding:28px 30px;margin-top:20px}.about h2{font-size:22px;margin:0 0 12px}.about p{margin:0;color:#4B565D;max-width:900px}.about p+p{margin-top:10px}.contact-strip{margin-top:46px;padding:29px 30px;background:#fff;border-top:3px solid #87A5B8}.contact-strip h2{font-size:22px;margin:0 0 9px}.contact-strip p{margin:0;color:#4B565D}.contact-strip a{display:inline-block;margin-top:13px;color:#315E7A;font-weight:750;text-underline-offset:3px}
+@media(max-width:740px){.site-header nav{padding:15px;align-items:flex-start;flex-direction:column;gap:14px}.brand{gap:12px}.brand img{width:48px;height:48px}.brand span{font-size:27px}.navlinks{gap:17px;font-size:12px}main{padding:0 15px 48px}.intro{margin:0 -15px 30px;padding:26px 15px 24px}.intro p{font-size:14px}.featured{padding:19px 14px;margin-bottom:34px}.sectionheading{align-items:flex-start;flex-direction:column;gap:4px}.sectionheading h1{font-size:25px}.feature-shell{padding:18px 16px}.feature-title{font-size:20px}.shelfhead{font-size:16px;padding:15px 14px}.shelfcontent{padding:22px 14px}.about,.contact-strip{padding:22px 18px}}
+
+/* Collapsible shelf: expanded by default while this is the only English series. */
+.shelfhead{cursor:pointer;list-style:none;user-select:none}
+.shelfhead::-webkit-details-marker{display:none}
+.shelfhead::marker{content:""}
+.shelfhead:hover{background:#F4F8FB}
+.shelfhead:focus-visible{outline:3px solid #6889A0;outline-offset:-4px}
+.shelf-name{min-width:0}
+.shelf-controls{display:flex;align-items:center;gap:18px;flex:none}
+.chevron{display:inline-block;width:11px;height:11px;border-right:2px solid #365F7A;border-bottom:2px solid #365F7A;transform:rotate(45deg);transition:transform .18s ease;margin-top:-5px}
+.shelfbox[open] .chevron{transform:rotate(225deg);margin-top:5px}
+.shelfcontent{padding:22px}
+/* One card per row. Cover at left, full title and subtitle at right. */
+.article-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.article-card{display:grid;grid-template-columns:minmax(180px,29%) minmax(0,1fr);gap:0;padding-left:16px;align-items:center;min-width:0;color:inherit;text-decoration:none;border:1px solid #DDE5EA;background:#fff;border-radius:6px;overflow:hidden;transition:border-color .15s ease,box-shadow .15s ease}
+.article-card:hover{border-color:#89AFC5;box-shadow:0 5px 18px rgba(27,70,94,.12)}
+.article-card:hover .card-title{text-decoration:underline;text-underline-offset:3px}
+.article-card:focus-visible{outline:3px solid #365F7A;outline-offset:3px}
+.card-cover{width:100%;height:auto;display:block;object-fit:contain;background:#061323;border-radius:0}
+.card-copy{padding:20px 24px;min-width:0}
+.card-caption{margin:0 0 8px;color:#365F7A;font-size:11px;font-weight:800;letter-spacing:.12em}
+.card-title{margin:0 0 7px;color:#263E50;font-family:Georgia,serif;font-size:26px;line-height:1.35}
+.card-subtitle{margin:0 0 12px;font-weight:750;font-size:17px;line-height:1.5;color:#365F7A}
+.card-desc{font-size:14px;line-height:1.8;color:#51616C;margin:0}
+@media(max-width:700px){.article-card{grid-template-columns:minmax(120px,34%) minmax(0,1fr)}.card-copy{padding:14px}.card-title{font-size:21px}.card-subtitle{font-size:15px}.card-desc{font-size:13px}.shelfcontent{padding:16px 12px}}
+@media(max-width:480px){.article-card{grid-template-columns:1fr}.card-cover{max-height:none}.card-copy{padding:15px}.card-title{font-size:22px}.card-subtitle{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.chevron,.article-card{transition:none}}
+.site-footer .footer-inner{max-width:1150px;margin:0 auto;text-align:center}
+.site-footer p{margin:4px 0;line-height:1.7}
+.site-footer .footer-publisher{font-size:15px;color:#365F7A}
+.site-footer .footer-description{font-size:13px;color:#536779}
+.site-footer .footer-copyright{margin-top:12px}
+.site-footer .footer-citation{max-width:720px;margin:3px auto 0;font-size:12px}
+
+/* Language switch: same role as Japanese homepage's blue English button. */
+.navlinks .japanese-switch{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;background:#315D47;border:1px solid #315D47;color:#fff;font-weight:700;padding:8px 13px;border-radius:9px;text-decoration:none;line-height:1.35;min-height:38px}
+.navlinks .japanese-switch:hover{background:#244B39;border-color:#244B39;color:#fff;text-decoration:none}
+.navlinks .japanese-switch:focus-visible{outline:3px solid #7BA78B;outline-offset:3px}
+.japanese-switch-icon{height:17px;width:17px;flex:none}
+
+.latest-list{margin-top:14px}.latest-list a{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--blue);font-weight:650}.latest-list a:hover{text-decoration:underline}.latest-status{font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap}.gx-group{border-top:1px solid var(--line);padding-top:12px}.gx-group>h3{font-size:19px;color:var(--blue);margin:0 0 15px}.placeholder{aspect-ratio:16/9;display:grid;align-content:center;text-align:center;background:#E7EFF5;color:#526979;font-size:13px}.planned:hover{box-shadow:none}.planned:hover .card-title{text-decoration:none}.preview-note{font-size:13px;color:var(--muted);padding:8px 0;text-align:center}.planned{scroll-margin-top:20px}
+/* Research scope shelves */
+.shelfbox{--shelf-accent:#365f7a;--shelf-tint:#edf4f8;--shelf-edge:#b9cfde;border-color:var(--shelf-edge);border-left:4px solid var(--shelf-accent)}
+#dsn-shelf{--shelf-accent:#344568;--shelf-tint:#e8edf5;--shelf-edge:#bec9da}
+#data-center-shelf{--shelf-accent:#52616b;--shelf-tint:#edf0f2;--shelf-edge:#c5cfd5}
+#japan-shelf,#gx-shelf{--shelf-accent:#365f7a;--shelf-tint:#e7f0f7;--shelf-edge:#b4cddd}
+#international-shelf{--shelf-accent:#38674e;--shelf-tint:#e8f2eb;--shelf-edge:#b5d1be}
+.shelfbox > .shelfhead{background:var(--shelf-tint);color:var(--shelf-accent)}
+.shelfbox > .shelfhead:hover{filter:brightness(.97)}
+.shelfbox > .shelfcontent{background:var(--shelf-tint);border-top-color:var(--shelf-edge)}
+.shelf-description{display:block;font-size:13px;line-height:1.6;font-weight:400;color:#4b5b65;margin-top:5px}
+.shelfbox > summary .chevron{transform:rotate(45deg);margin-top:-5px;border-color:var(--shelf-accent)}
+.shelfbox[open] > summary .chevron{transform:rotate(225deg);margin-top:5px}
+#data-center-shelf > .shelfcontent > .shelfbox:first-child{margin-top:0}
+#gx-shelf{margin-top:0;border-left-width:2px}
+#gx-shelf > .shelfhead{font-size:16px}
+.international-empty{margin:0;color:#486353;font-size:14px}
+@media(max-width:700px){.shelfbox > .shelfcontent{padding:12px 9px}.shelf-controls{gap:8px}.shelfhead{gap:8px}.shelf-description{font-size:12px}.count{white-space:nowrap}}
+
+.latest-copy .card-title{margin:0;font-size:18px;line-height:1.4}
+@media(max-width:700px){.latest-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.latest-copy{padding:10px}.latest-copy .card-title{font-size:15px}}
+
+.latest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,260px));gap:16px;justify-content:start}.latest-card{display:block;min-width:0;color:inherit;text-decoration:none;border:1px solid #DDE5EA;background:#fff;border-radius:5px;overflow:hidden}.latest-card:hover{border-color:#89AFC5}.latest-card .card-cover{width:100%;aspect-ratio:16/9;object-fit:contain;background:#E7EFF5}.latest-copy{padding:14px}.latest-card:only-child{max-width:300px}.latest-grid:has(> :only-child){grid-template-columns:minmax(0,300px)}#latest .feature-shell{width:fit-content;max-width:100%}@media(max-width:700px){.latest-grid:has(> :only-child){grid-template-columns:minmax(0,260px)}}
+
+/* Consultation: a separate, non-collapsible service shelf. */
+#consultation-shelf{--shelf-accent:#38674e;--shelf-tint:#e8f2eb;--shelf-edge:#b5d1be}
+#consultation-shelf > .shelfhead{cursor:default;user-select:auto}
+#consultation-shelf > .shelfhead:hover{filter:none}

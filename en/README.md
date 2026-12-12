@@ -4,10 +4,17 @@ This file governs additions to `en/`. It is an internal maintenance document, no
 
 ## Authoritative template
 
-- Use `en/data-center/environment-agreement/index.html` (Data Center Noise and Waste Heat in Japan) as the existing article HTML and CSS template. **Copy its existing CSS verbatim**. Do not independently change fonts, colors, sizes, margins, widths, layout, article shell, header, sidebar, citation panel, or footer.
+- Use `en/data-center/environment-agreement/index.html` (Data Center Noise and Waste Heat in Japan) as the existing article HTML and CSS template. **Use the shared external CSS files described below; do not copy the CSS into each HTML.** Do not independently change fonts, colors, sizes, margins, widths, layout, article shell, header, sidebar, citation panel, or footer.
 - Reproduce the English article as one HTML page even when the source manuscript contains several chapters. Keep chapter and subsection headings in manuscript order. Do not create separate chapter, table-of-contents, or revision-history pages unless explicitly instructed.
 - Preserve the original manuscript's words, tables, figures and references; do not add summaries or captions without authorization. Insert illustrations only at source-designated positions, retaining original files.
 - Do not copy the Japanese website's HTML structure to English articles. Japanese and English article layouts differ.
+
+## Shared CSS maintenance
+
+- All English pages reference `en/assets/common.css` first. Home and Contact then reference `home.css` and `contact.css` respectively; Home retains its existing page-specific overrides.
+- English research articles reference `article-common.css` next, followed by `data-center-article.css` or `dsn-article.css` according to the series. Preserve the existing order of rules and approved page-specific overrides (including the related-research cards in the thriving-city article). Do not merge differing layouts or alter the existing visual design.
+- Additions must reuse the appropriate shared stylesheets; add only necessary page-specific rules. Any shared CSS changes must be tested against every affected page at desktop and mobile sizes.
+- Consultation is a service page, not a research article. Place its entry under Data Center & Digital Infrastructure alongside the Japan and International shelves, without including it in research counts or Newly Added Articles. Use the existing English design and the approved copy and image; omit research-only sidebar, citation and publication information. Link to the existing English Contact page without altering its content or form.
 
 ## References and right sidebar
 
@@ -28,5 +35,5 @@ This file governs additions to `en/`. It is an internal maintenance document, no
 - Add each new article to the existing root `sitemap.xml`, preserving existing URLs. Avoid `noindex` on public pages.
 - Deliver two ZIPs: (1) complete current HP and (2) only files different from the provided baseline HP. Each package must stand on its own without relying on earlier, unuploaded patches.
 - Preserve Japanese filenames. Some legacy ZIPs may contain CP437-decoded UTF-8 (mojibake) member names; normalize them to the intended UTF-8 filename when packaging, without editing the file bytes. Reject filename collisions. Do not rename files arbitrarily.
-- Compare each article's CSS directly with the canonical English template; ensure it is **identical**. Validate all local images, anchors, title/metadata, reference headings and sidebar links, ZIP CRC and baseline differences. Test navigation in a browser where available; disclose any checks that could not be performed.
+- Ensure data-center research articles reference the same shared CSS files in the same order as the canonical English template; retain only approved page-specific CSS. Validate all local images, anchors, title/metadata, reference headings and sidebar links, ZIP CRC and baseline differences. Test navigation in a browser where available; disclose any checks that could not be performed.
 - Never change existing articles or styling outside the specifically approved scope.

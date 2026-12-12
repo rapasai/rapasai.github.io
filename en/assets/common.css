@@ -1,0 +1,4 @@
+*{box-sizing:border-box}
+.site-header{background:#fff;border-bottom:1px solid #E2E7EA}
+.brand img{width:68px;height:68px;object-fit:contain}
+.site-footer{border-top:1px solid #DFE5E8;background:#fff;padding:25px 28px;color:#68747B;font-size:13px;text-align:center}
