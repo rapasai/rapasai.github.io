@@ -29,6 +29,14 @@ This file governs additions to `en/`. It is an internal maintenance document, no
 - The English homepage's accordion shelves are HTML `<details>`. A breadcrumb pointing to a shelf uses `../../index.html#SHELF-ID`. The homepage must open the target shelf and its ancestor shelves and scroll to it on arrival; ordinary default open/closed states must be preserved.
 - `Newly Added Articles` must show all English articles included in the current addition batch; do not silently restrict the count. Also list each article in its appropriate Research Library shelf. Do not add unpublished future articles.
 
+## Language versions and hreflang (site-wide)
+
+- For equivalent Japanese and English pages hosted on this website, set `<html lang="ja">` or `<html lang="en">` as appropriate. Add `<link rel="alternate" hreflang="ja" href="...">` and `<link rel="alternate" hreflang="en" href="...">` to the HTML head of both pages, including self-reference and reciprocal reference.
+- Use absolute HTTPS URLs matching each target page's canonical URL exactly. Each language version retains its own self-referencing canonical. Keep the XML sitemaps consistent with the canonical URLs and any language alternate annotations already maintained there.
+- Apply this rule to equivalent home, contact, service and article pages. Do not pair unrelated pages or individual chapters with a full translated report unless they are equivalent. For an English full report corresponding to a Japanese report split into chapters, use the Japanese report's main entry page as the report-level counterpart, not its individual chapters or revision history.
+- If no corresponding language page exists, omit hreflang. Where the Japanese original exists only on note and reciprocal annotations cannot be maintained, omit hreflang for that pair and retain the ordinary source link.
+- When adding, translating, moving or revising pages, verify both versions, the language codes, self-reference, reciprocal references, canonical URL agreement, target existence, indexability and sitemap consistency. Include all necessary changes in the cumulative delivery ZIPs. Do not change visible content or design merely to implement language metadata. Disclose any live checks not performed.
+
 ## URLs and packaging
 
 - Use a dedicated `en/data-center/<article-slug>/index.html` and an `assets/` directory with stable relative URLs to title and body figures. Use absolute HTTPS URLs for canonical and OGP.
