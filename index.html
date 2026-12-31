@@ -211,7 +211,7 @@ function renderBookSearch(){
 function render(){
   // 書籍紹介は独立した書籍の本棚とおすすめ記事に掲載する。
   const bookIntroduction={"title":"【書籍紹介】データセンターを使って、豊かな街をつくろう！","url":"https://note.com/rapasai_lab/n/n8c9a5c3e8721","cover":"assets/book-introduction-thriving-city.png","recommendation":"公開記事で描いた街を舞台に、新たな調査を重ねて全編を書き下ろしました。環境管理、インフラ整備の費用負担、計算能力の確保と地域への利益還元などを、会話とカラーイラストを交えて紹介します。日本語版・英語版をAmazonで販売しています。"};
-  const publications=[bookIntroduction];
+  const publications=[bookIntroduction,{"title":"【書籍紹介】欧州の国家戦略が築く巨大デジタルインフラ（第1巻）　データセンターの中で動くスーパーコンピューター――LUMIとは何か","url":"https://note.com/rapasai_lab/n/n1ba76f6548dc","cover":"assets/book-introduction-european-digital-infrastructure-vol1.png"},{"title":"【書籍紹介】欧州の国家戦略が築く巨大デジタルインフラ（第2巻）　国境を越えて共有するという選択――EuroHPC JUとは何か","url":"https://note.com/rapasai_lab/n/n66e3e0ed32d2","cover":"assets/book-introduction-european-digital-infrastructure-vol2.png"}];
   const picks=[bookIntroduction,allArticles.find(x=>x.recommendation_slot==='town_design_pick'),allArticles.find(x=>x.recommendation_slot==='environment_agreement_pick')].filter(Boolean);
   document.querySelector('#featured-items').innerHTML=picks.map(featureArticle).join('');
   const publicationsOpen=publicationsExpanded;
